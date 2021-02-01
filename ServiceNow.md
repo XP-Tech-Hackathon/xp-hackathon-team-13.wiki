@@ -22,9 +22,9 @@ Ao terminar, você terá um link para utilização, um usuário e uma senha que 
 <img src="https://github.com/XP-Tech-Hackathon/xp-hackathon-team-13/blob/main/Diagram/13_activity_definitions.png"/>
 <img src="https://github.com/XP-Tech-Hackathon/xp-hackathon-team-13/blob/main/Diagram/14_activity_definitions.png"/>
 <img src="https://github.com/XP-Tech-Hackathon/xp-hackathon-team-13/blob/main/Diagram/15_activity_definitions.png"/>
-<img src="https://github.com/XP-Tech-Hackathon/xp-hackathon-team-13/blob/main/Diagram/16_activity_definitions.png"/>
 
 ## Configuração do Workflow
+<img src="https://github.com/XP-Tech-Hackathon/xp-hackathon-team-13/blob/main/Diagram/16_activity_definitions.png"/>
 <img src="https://github.com/XP-Tech-Hackathon/xp-hackathon-team-13/blob/main/Diagram/17_activity_definitions.png"/>
 <img src="https://github.com/XP-Tech-Hackathon/xp-hackathon-team-13/blob/main/Diagram/18_activity_definitions.png"/>
 <img src="https://github.com/XP-Tech-Hackathon/xp-hackathon-team-13/blob/main/Diagram/19_activity_definitions.png"/>
